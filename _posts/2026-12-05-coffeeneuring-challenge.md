@@ -55,6 +55,7 @@ I’ve done similar challenges in past years:
 - Total rides: 8
 - Total locations: 8
 - Total coffeeneuring miles: 59.5
+
 ## Observations
 
 Last year I wrote that one connecting thread of this year's rides is how many were social. This year’s rides were somehow even more social! Lots of going out to meet people, or running into folks while I was out. During this challenge my wife and I both celebrated our birthdays and threw a big party to mark the occasion. On fall number 5 in Rhode Island, we are feeling loved and supported, and the blue wave this election put some major wind in our sails too. It also doesn’t hurt that it’s been a pretty mild and dry fall, very conducive to bike rides even after the time change put sunset before 4:30pm.
